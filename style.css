@@ -1,0 +1,73 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#eee;
+}
+
+/* Flag container */
+.flag{
+    width: 80vw;
+    max-width: 450px;
+    aspect-ratio: 3 / 2;
+    border: 2px solid black;
+}
+
+/* Stripes */
+.stripe{
+    width:100%; 
+     height:33.33%;
+}
+
+.saffron{
+    background:#FF9933;
+}
+
+.white{
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.green{
+    background:#138808;
+}
+
+/* Chakra */
+.chakra{
+    width:20%;
+    aspect-ratio:1;
+    border:3px solid #000080;
+    border-radius:50%;
+    position:relative;
+    animation: rotate 6s linear infinite;
+}
+
+/* Chakra spokes */
+.chakra span{
+    position:absolute;
+    width:2px;
+    height:100%;
+    background:#000080;
+    left:50%;
+    top:0;
+    transform: rotate(calc(15deg * var(--i)));
+    transform-origin: center;
+}
+
+/* Rotation animation */
+@keyframes rotate{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
